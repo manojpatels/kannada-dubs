@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "licence": "CC BY-SA 4.0",
  "films": [
   {
@@ -367,7 +367,7 @@
    "year": "2022",
    "original_language": "Hindi",
    "director": "Ayan Mukerji",
-   "starring": "Amitabh Bachchan; Ranbir Kapoor; Alia Bhatt; Mouni Roy",
+   "starring": "Amitabh Bachchan; Shah Rukh Khan; Ranbir Kapoor; Alia Bhatt",
    "status": "confirmed",
    "evidence": "Released in Hindi, Tamil, Telugu, Malayalam and Kannada.",
    "sources": "https://ca.news.yahoo.com/brahm-stra-part-one-shiva-112730563.html | https://en.wikipedia.org/wiki/Brahmāstra:_Part_One_–_Shiva | https://www.sacnilk.com/movie/Brahmastra"
@@ -481,6 +481,16 @@
    "status": "announced",
    "evidence": "Originally made in Hindi, the film will also be released in Telugu, Tamil, Kannada, and Malayalam.",
    "sources": "https://en.wikipedia.org/wiki/Maharagni:_Queen_of_Queens"
+  },
+  {
+   "title": "Half",
+   "year": "2027",
+   "original_language": "Malayalam",
+   "director": "Samjad",
+   "starring": "Ranjith Sajeev; Aiswarya Raj; Abbas; Amala Paul",
+   "status": "announced",
+   "evidence": "Half is being planned to release in Malayalam, Tamil, Telugu, Hindi and Kannada languages.",
+   "sources": "https://en.wikipedia.org/wiki/Half_(film)"
   },
   {
    "title": "Aadu 3",
@@ -1103,16 +1113,6 @@
    "sources": "https://en.wikipedia.org/wiki/Pournami_Raavil_3D"
   },
   {
-   "title": "Half",
-   "year": "",
-   "original_language": "Malayalam",
-   "director": "Samjad",
-   "starring": "Ranjith Sajeev; Aishwarya Raj; Abbas; Amala Paul",
-   "status": "announced",
-   "evidence": "Half is being planned to release in Malayalam, Tamil, Telugu, Hindi and Kannada languages.",
-   "sources": "https://en.wikipedia.org/wiki/Half_(film)"
-  },
-  {
    "title": "Kathanar – The Wild Sorcerer",
    "year": "",
    "original_language": "Malayalam",
@@ -1179,7 +1179,7 @@
    "director": "Raja Karuppasamy",
    "starring": "Rishikanth; Anishma Anilkumar",
    "status": "confirmed",
-   "evidence": "The post-theatrical digital streaming rights were acquired by Netflix.The film started streaming on Netflix from 18 September 2026 in Tamil, Telugu, Malayalam, Kannada and Hindi languages.",
+   "evidence": "The post-theatrical digital streaming rights were acquired by Netflix.The film started streaming on Netflix from 18 September 2026 in Tamil, Telugu, Malayalam, Kannada and Hindi languages., while the satellite Rights were bagged by Sony Vizha",
    "sources": "https://en.wikipedia.org/wiki/Modha_Rathri"
   },
   {
@@ -1991,6 +1991,16 @@
    "status": "confirmed",
    "evidence": "The film began streaming on Netflix from 18 September 2026 in Telugu, Tamil, Malayalam, Kannada and Hindi languages.",
    "sources": "https://en.wikipedia.org/wiki/Irumudi"
+  },
+  {
+   "title": "Itllu Arjuna",
+   "year": "2026",
+   "original_language": "Telugu",
+   "director": "Mahesh Uppala",
+   "starring": "Aniesh Reddy; Anaswara Rajan; Vennela Kishore; Praveena",
+   "status": "confirmed",
+   "evidence": "The film started streaming on JioHotstar from 11 December 2026 in Telugu, Tamil, Malayalam, Kannada and Hindi languages.",
+   "sources": "https://en.wikipedia.org/wiki/Itllu_Arjuna"
   },
   {
    "title": "Korean Kanakaraju",
@@ -3081,6 +3091,16 @@
    "status": "confirmed",
    "evidence": "The Telugu version of Mayabazar was also dubbed into Kannada.",
    "sources": "https://en.wikipedia.org/wiki/Mayabazar"
+  },
+  {
+   "title": "Kalahasti Mahatyam",
+   "year": "1954",
+   "original_language": "Telugu",
+   "director": "H. L. N. Simha",
+   "starring": "Dr. Rajkumar; K. Malathi; Mudigonda Lingamurthy; B. Padmanabham",
+   "status": "confirmed",
+   "evidence": "Many scenes featuring Kannada actors were dubbed from the Kannada version.",
+   "sources": "https://en.wikipedia.org/wiki/Kalahasti_Mahatyam"
   },
   {
    "title": "Maa Gopi",

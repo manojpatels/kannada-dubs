@@ -1,12 +1,10 @@
+## Added automatically from Wikipedia
+
+Please glance at these. In verification.csv, mark a wrong one `exclude`, or `unconfirmed` if the Kannada version was only announced.
+
+- [Itllu Arjuna](https://en.wikipedia.org/wiki/Itllu_Arjuna) (2026, Telugu): The film started streaming on JioHotstar from 11 December 2026 in Telugu, Tamil, Malayalam, Kannada and Hindi languages.
+- [Kalahasti Mahatyam](https://en.wikipedia.org/wiki/Kalahasti_Mahatyam) (1954, Telugu): Many scenes featuring Kannada actors were dubbed from the Kannada version.
+
 ## Wikipedia wording changed
 
-- [Fauzi (film)](https://en.wikipedia.org/wiki/Fauzi_(film)): Fauzi is scheduled to theatrical release on 19 March 2027 in original Telugu language, the film was also released in Hindi, Tamil, Kannada, Malayalam and English languages.
-
-## Streaming news to check by hand
-
-If a headline confirms a Kannada version, add a row to press_dubs.csv.
-
-- ['Ramayana' Kannada dub eyes ₹100-crore club in India net haul; how much does it need? | Box Office Collection - The Week](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGc3eUhUODlxXy1YM0RlWmhBWTFhZ0JRRXNaVlVvU0ZScVpuUFRDX2JpZ2VsQXUzODNTRy1aN1FmT01XbmFhMHZMSEFzT1JYMk0tbDNyQUpnNktVdnFtUW5reXNNNWZYRmR1b1JETDBUM1Jmc0F1Z3ZqaWhEa3B5bU84TFd3V1AyRUJqSDUzb2lWcXZTOHFCeHJZbWfSAaIBQVVfeXFMTW5CMzJ1b25CMEpic2ZHaTN0dlREM3o1R2NHWjVzMzlSb2pSSjdlX0JyWHhMQTM2d1NTR05BZDFiOVc0bDExQnJXLS1kOUF6MWlqSUFkU0pEek1HX1JWU2RVZ1NtamFkY25BMFl5eHJ6ZHlRTnZIajZISVFWcmJ1OGQzSzNwVDNqWXY2YlF1Vlk0ZDhJN0VwSlEzeHZ0QjZ5Q1Rn?oc=5) (Mon, 07 Dec 2026)
-- [Ramayana Set to Become the First Kannada-Dubbed Film to Gross ₹100 Crore at the Box Office - Sacnilk](https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2F3VFV5MlZCVElpd2xWZ0Q4cXpmWEU2XzMxQXVENzVsU1pibVVfVXNteUgzdm9OTnpvb2R3aHl2WjJZU2dpdEl0SFE4VnlwbE5CNXFYMElNQ1VHRlA1dlpFV3dva1dBVVYyTEJJREczY3F4ZkNEZ0tUWW1wd1BPbG9yT3BSNE40NkFFdE1xdHg1VDZKVDR2R2d4OUtKYVFmb3VwTnlrZTA2LUdDLWZCRGp3RkQxTC1ValE?oc=5) (Tue, 01 Dec 2026)
-- [Ramayana Becomes the First Kannada-Dubbed Film to Gross ₹100 Crore - EkSukoon](https://news.google.com/rss/articles/CBMia0FVX3lxTE1xeUlyV2VKVExrTzV6SjQwVzhWbnZfbmZ5ei1zWmc0aVhRTGt2bFZCbHZHQ2hDTVNScW4zbnJfTkZnbXFPSzlwUTR3UGJaNnYxT182N2drQzdHNlJQM1U2ZllfOG9RSFRBYV9V?oc=5) (Wed, 02 Dec 2026)
-- [Ramayana box office Day 27: Film mints Rs 1,866 crore, Kannada dub hits Rs 100 crore - India Today](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMERjbW5RTTZ5N2dBN3BnMkt2aTF0QXdfdEZjNzZzeVBkQTNiUlJVSUlXd2FfZ0N3UXJGT1lXT01rX2gzSFNkaUwxd1F4Ti1acjFkN0hjU2tUYjd2Y2FOWURza1NrOEhuYUVYdkJoWU9kQnlLRWFKXzJfU0FOUFpNLUFlT1czMEtUWWZhMHFLR2JOdmUwbmxUdnpDckZWanF0OXNoVEVPMWJDNEVMWmpjQkk1YjVPUERiWE5NZEdkbmN3em9RLURoTHdqa0V0X0plLTVvdXZDd19kNDZ2bmtrLVJNMNIB6AFBVV95cUxNcEFwelFyM3ZzVEpjRl9nZ25hTXlENU0wRkNkX3dQeUxfYWJ2NmhXQkNLWklpcXI3bm5QRnUxcFhvemZpWnM3QXN0Q3hxWlIwZzRWbm14cVdwYkFjU0FIelB4c0RpYzJaMlZoc2NQTWRUY0dXaklxQkZwQWVveUE2LVRGRG9hWjJiRi1ORjVCNjFXSlBra3djRHZTcGZHYng1M1QyR054NTcySXZXLVNfaHFfN25kLXlGM1h4cmpMN1pBTkUtNy1KeWVDbEhxUHg1dEMyYTZCbFp0VGszNU55VnFXNDFQYVRU?oc=5) (Wed, 02 Dec 2026)
+- [Modha Rathri](https://en.wikipedia.org/wiki/Modha_Rathri): The post-theatrical digital streaming rights were acquired by Netflix.The film started streaming on Netflix from 18 September 2026 in Tamil, Telugu, Malayalam, Kannada and Hindi languages., while the 
